@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="JIRA APIs Test Suite">
+    <test name="Issues APIs">
+        <classes>
+            <class name="jira.tests.TestIssueEndpoints"/>
+            <methods>
+                <include name="verifyAddAttachment"/>
+            </methods>
+        </classes>
+    </test>
+</suite>

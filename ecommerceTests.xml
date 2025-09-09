@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="Ecommerce Test Suite">
+    <test name="Issues APIs">
+        <classes>
+            <class name="ecommerce.tests.OrderTest"/>
+        </classes>
+    </test>
+</suite>
